@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{seo.title}}</title>
+  <meta name="description" content="{{seo.description}}">
+  <meta name="color-scheme" content="light">
+  {{{meta}}}
+  <link rel="stylesheet" href="/styles/theme.css">
+  <link rel="stylesheet" href="/styles/base.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <p><strong>{{business.name}}</strong></p>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <h1>{{business.name}}</h1>
+      <p>{{business.tagline}}</p>
+    </div>
+    {{{sections}}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      {{{contact}}}
+      <p>&copy; {{year}} {{business.name}}</p>
+    </div>
+  </footer>
+</body>
+</html>

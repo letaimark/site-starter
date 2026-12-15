@@ -1,0 +1,19 @@
+{
+  "lang": "en",
+  "seo": {
+    "title": "",
+    "description": "",
+    "siteUrl": "",
+    "ogImage": ""
+  },
+  "business": {
+    "name": "Business Name",
+    "tagline": "This site is being set up. Check back soon."
+  },
+  "sections": [],
+  "contact": {
+    "phone": "",
+    "email": "",
+    "address": ""
+  }
+}

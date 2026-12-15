@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers (static assets) config. Serves the built site in ./dist.
+  // Change "name" per customer; it becomes the project name and the
+  // <name>.<account>.workers.dev address. Build first: `npm run build`.
+  "name": "site-starter",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}
